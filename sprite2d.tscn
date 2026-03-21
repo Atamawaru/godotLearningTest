@@ -1,10 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://cbf4cfsj6bqfa"]
+[gd_scene load_steps=3 format=3 uid="uid://cbf4cfsj6bqfa"]
 
 [ext_resource type="Texture2D" uid="uid://dk8k2wh231okp" path="res://icon.svg" id="1_plbn3"]
+[ext_resource type="Script" path="res://sprite_2d.gd" id="2_wxytm"]
 
 [node name="Node2D" type="Node2D"]
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(526, 279)
-scale = Vector2(4.79688, 2.33594)
+position = Vector2(547.75, 239.125)
+scale = Vector2(1.06641, 0.966798)
 texture = ExtResource("1_plbn3")
+script = ExtResource("2_wxytm")
