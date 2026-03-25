@@ -1,0 +1,5 @@
+What to learn in this game project:
+
+1. Player movement (2D Vectors, rotation matrices, input keys)
+2. Player shooting bullet (vectors, bullet object, instantiation)
+.. More to add
