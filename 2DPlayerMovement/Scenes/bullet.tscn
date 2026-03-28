@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://dkap7vc66x8on"]
 
-[ext_resource type="Texture2D" uid="uid://bd5c2pqlkmlnb" path="res://PC _ Computer - Touhou Chireiden (Subterranean Animism) - Miscellaneous - Bullets.png" id="1_erin4"]
-[ext_resource type="Script" path="res://bullet.gd" id="2_4bt3c"]
+[ext_resource type="Texture2D" uid="uid://bd5c2pqlkmlnb" path="res://Textures/PC _ Computer - Touhou Chireiden (Subterranean Animism) - Miscellaneous - Bullets.png" id="1_erin4"]
+[ext_resource type="Script" path="res://Scripts/bullet.gd" id="2_4bt3c"]
 
 [node name="Bullet" type="Sprite2D"]
 scale = Vector2(1.7069, 1.7069)

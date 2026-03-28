@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://cbf4cfsj6bqfa"]
+
+[ext_resource type="Texture2D" uid="uid://dk8k2wh231okp" path="res://Textures/icon.svg" id="1_tcgge"]
+[ext_resource type="Script" path="res://Scripts/player.gd" id="2_y6qfm"]
+[ext_resource type="PackedScene" uid="uid://dkap7vc66x8on" path="res://Scenes/bullet.tscn" id="3_y18qk"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Player" type="Sprite2D" parent="."]
+position = Vector2(547.75, 239.125)
+scale = Vector2(1.06641, 0.966798)
+texture = ExtResource("1_tcgge")
+script = ExtResource("2_y6qfm")
+bullet = ExtResource("3_y18qk")

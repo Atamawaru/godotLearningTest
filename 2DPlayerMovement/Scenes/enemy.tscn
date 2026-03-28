@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://ba5m0xcidduaj"]
+
+[node name="Enemy" type="Sprite2D"]

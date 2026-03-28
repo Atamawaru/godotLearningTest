@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bd5c2pqlkmlnb"
-path="res://.godot/imported/PC _ Computer - Touhou Chireiden (Subterranean Animism) - Miscellaneous - Bullets.png-baecd9723d95ed7210c2c1211781ea48.ctex"
+uid="uid://dk8k2wh231okp"
+path="res://.godot/imported/icon.svg-f434aa81383d8e7efdc588f214c40953.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://PC _ Computer - Touhou Chireiden (Subterranean Animism) - Miscellaneous - Bullets.png"
-dest_files=["res://.godot/imported/PC _ Computer - Touhou Chireiden (Subterranean Animism) - Miscellaneous - Bullets.png-baecd9723d95ed7210c2c1211781ea48.ctex"]
+source_file="res://Textures/icon.svg"
+dest_files=["res://.godot/imported/icon.svg-f434aa81383d8e7efdc588f214c40953.ctex"]
 
 [params]
 
@@ -32,3 +32,6 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
+svg/scale=1.0
+editor/scale_with_editor_scale=false
+editor/convert_colors_with_editor_theme=false
