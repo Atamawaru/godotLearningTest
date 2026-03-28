@@ -1,0 +1,15 @@
+
+Main idea of Bullet Hell Ship project:
+	1. Player controls ship (arrow keys to move, combinations of arrows keys lets you move)
+	2. Player is able to shoot a single projectile using the 'Z' key
+	3. Enemies spawn near the screen border and start approaching the player
+	4. Enemies hit by player get killed, earning score for the player
+	5. If the enemy touches the player, the game ends
+
+What to learn in this game project:
+
+1. Player movement (2D Vectors, rotation matrices, input keys) DONE
+2. Player shooting bullet (vectors, bullet object, instantiation) DONE
+3. Enemy spawning (enemy object, instantiation, pathfinding)
+4. Score system 
+.. More to add
